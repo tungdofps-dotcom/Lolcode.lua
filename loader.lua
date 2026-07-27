@@ -1,5 +1,5 @@
  local success, result = pcall(function()
-    return game:HttpGet("https://raw.githubusercontent.com/tungdofps-dotcom/Lolcode.lua/refs/heads/main/Lolcode.lua")
+    return game:HttpGet("https://raw.githubusercontent.com/tungdofps-dotcom/Lolcode.lua/refs/heads/main/loader.lua")
 end)
 
 if success and result then
